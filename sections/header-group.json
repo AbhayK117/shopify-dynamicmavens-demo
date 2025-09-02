@@ -1,0 +1,187 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "name": "t:sections.header.name",
+  "type": "header",
+  "sections": {
+    "announcement-bar": {
+      "type": "announcement-bar",
+      "blocks": {
+        "announcement-bar-0": {
+          "type": "announcement",
+          "settings": {
+            "text": "Welcome to our store",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "announcement-bar-0"
+      ],
+      "settings": {
+        "auto_rotate": false,
+        "change_slides_speed": 5,
+        "color_scheme": "scheme-1",
+        "show_line_separator": true,
+        "show_social": false,
+        "enable_country_selector": false,
+        "enable_language_selector": false
+      }
+    },
+    "header": {
+      "type": "header",
+      "blocks": {
+        "offer_banner_PhGDLn": {
+          "type": "offer_banner",
+          "settings": {
+            "image": "shopify://shop_images/Membership_Menu_Cards_Men.jpg",
+            "title": "BYLT+ Rewards",
+            "content": "<p>Unlock 15% Store Credit and More</p>",
+            "attach_to": "men",
+            "link": "#"
+          }
+        },
+        "offer_banner_A34xyn": {
+          "type": "offer_banner",
+          "settings": {
+            "image": "shopify://shop_images/Membership_Menu_Cards_Women.jpg",
+            "title": "BYLT+ Rewards",
+            "content": "<p>Unlock 25% Store Credit and More</p>",
+            "attach_to": "women",
+            "link": "#"
+          }
+        },
+        "links_6CgVNX": {
+          "type": "links",
+          "settings": {
+            "title": "Activity",
+            "menu": "men-activity",
+            "attach_to": "men"
+          }
+        },
+        "links_feaUbq": {
+          "type": "links",
+          "settings": {
+            "title": "Activity",
+            "menu": "men-activity",
+            "attach_to": "women"
+          }
+        },
+        "image_text_TkLD9M": {
+          "type": "image_text",
+          "settings": {
+            "image": "shopify://shop_images/nav-boys.jpg",
+            "text": "BOYS",
+            "attach_to": "kids",
+            "link": "#"
+          }
+        },
+        "image_text_FCEnBG": {
+          "type": "image_text",
+          "settings": {
+            "image": "shopify://shop_images/nav-girls.jpg",
+            "text": "Girls",
+            "attach_to": "kids",
+            "link": "#"
+          }
+        },
+        "image_text_HBTrmy": {
+          "type": "image_text",
+          "settings": {
+            "image": "shopify://shop_images/nav-boys-girls.jpg",
+            "text": "Shop All",
+            "attach_to": "kids",
+            "link": "#"
+          }
+        },
+        "image_text_t4T7Tm": {
+          "type": "image_text",
+          "settings": {
+            "image": "shopify://shop_images/2packs.jpg",
+            "text": "2 & 3 PACKS",
+            "attach_to": "bundles",
+            "link": "#"
+          }
+        },
+        "image_text_wycjYa": {
+          "type": "image_text",
+          "settings": {
+            "image": "shopify://shop_images/5packs.jpg",
+            "text": "5 PACKS",
+            "attach_to": "bundles",
+            "link": "#"
+          }
+        },
+        "image_text_84YUA7": {
+          "type": "image_text",
+          "settings": {
+            "image": "shopify://shop_images/lc-dsktp.jpg",
+            "text": "MEN",
+            "attach_to": "last call",
+            "link": "#"
+          }
+        },
+        "image_text_ymDY3L": {
+          "type": "image_text",
+          "settings": {
+            "image": "shopify://shop_images/lc-dsktp-w.jpg",
+            "text": "WOMEN",
+            "attach_to": "last call",
+            "link": "#"
+          }
+        },
+        "image_text_td88XC": {
+          "type": "image_text",
+          "settings": {
+            "image": "shopify://shop_images/lastcall-3_1.jpg",
+            "text": "SHOP ALL",
+            "attach_to": "last call",
+            "link": "#"
+          }
+        }
+      },
+      "block_order": [
+        "offer_banner_PhGDLn",
+        "offer_banner_A34xyn",
+        "links_6CgVNX",
+        "links_feaUbq",
+        "image_text_TkLD9M",
+        "image_text_FCEnBG",
+        "image_text_HBTrmy",
+        "image_text_t4T7Tm",
+        "image_text_wycjYa",
+        "image_text_84YUA7",
+        "image_text_ymDY3L",
+        "image_text_td88XC"
+      ],
+      "settings": {
+        "logo_position": "middle-center",
+        "mobile_logo_position": "center",
+        "menu": "main-menu",
+        "menu_type_desktop": "mega",
+        "menu_type_mobile": "mega",
+        "sticky_header_type": "on-scroll-up",
+        "show_line_separator": true,
+        "color_scheme": "scheme-1",
+        "menu_color_scheme": "scheme-1",
+        "enable_country_selector": true,
+        "enable_language_selector": true,
+        "enable_customer_avatar": true,
+        "margin_bottom": 0,
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    }
+  },
+  "order": [
+    "announcement-bar",
+    "header"
+  ]
+}
